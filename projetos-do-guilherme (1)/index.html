@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Projetos do Guilherme</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container pt-3">
+            <nav class="nav-pill d-flex align-items-center justify-content-between">
+                <a class="brand" href="#inicio">&lt;/&gt; <span>Guilherme</span></a>
+                <ul class="nav">
+                    <li class="nav-item"><a class="nav-link active" href="#inicio">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+                </ul>
+            </nav>
+            <header class="hero row align-items-center g-4" id="inicio">
+                <div class="col-lg-7">
+                    <h1>Projetos do <span class="laranja">Guilherme</span></h1>
+                    <p class="lead">Uma trajetória de aprendizados, projetos e muito código!</p>
+                    <div class="sublinha"></div>
+                    <a href="#projetos" class="btn btn-marrom mt-4">Conheça meus projetos</a>
+                </div>
+                <div class="col-lg-5 text-center">
+                    <svg class="laptop" viewBox="0 0 400 300" role="img" aria-label="Notebook com símbolo de código">
+                        <rect x="70" y="30" width="260" height="170" rx="14" fill="#8a4a24"/>
+                        <rect x="82" y="42" width="236" height="146" rx="6" fill="#4a2209"/>
+                        <path d="M160 85l-34 30 34 30M240 85l34 30-34 30M215 80l-30 70" fill="none" stroke="#fdf1e1" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M40 210h320l-18 42a8 8 0 0 1-7 5H65a8 8 0 0 1-7-5z" fill="#e4c3a4"/>
+                        <rect x="165" y="222" width="70" height="10" rx="5" fill="#c9a37f"/>
+                    </svg>
+                </div>
+            </header>
+            <main id="projetos" class="pt-4 pb-5">
+                <h2 class="secao mb-1">Meus projetos</h2>
+                <p class="mb-4">Clique em um card para abrir o projeto.</p>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card card-projeto">
+                            <div class="capa"><img src="img/poligrafo.svg" alt="Gráfico de polígrafo com uma lupa"></div>
+                            <div class="card-body p-4">
+                                <h3 class="card-title"><a class="stretched-link" href="https://guipietro09.github.io/Poligrafo/" target="_blank" rel="noopener">Sistema de Teste do Polígrafo</a></h3>
+                                <p class="card-text">Questionário interativo no estilo investigação policial: o suspeito responde às perguntas e o sistema analisa as respostas para dar um resultado.</p>
+                                <span class="ver">Abrir projeto →</span>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card card-projeto">
+                            <div class="capa"><img src="img/ecommerce.jpg" alt="Notebook, smartwatch, celular e fone da loja TechNova"></div>
+                            <div class="card-body p-4">
+                                <h3 class="card-title"><a class="stretched-link" href="https://guipietro09.github.io/Projeto-ecommerce/" target="_blank" rel="noopener">TechNova — E-commerce</a></h3>
+                                <p class="card-text">Loja virtual de tecnologia com páginas de produtos, cadastro, sobre e contato, mostrando notebooks, smartwatches e fones.</p>
+                                <span class="ver">Abrir projeto →</span>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card card-projeto">
+                            <div class="capa"><img src="img/contador.jpg" alt="Multidão assistindo a fogos de artifício em um evento noturno"></div>
+                            <div class="card-body p-4">
+                                <h3 class="card-title"><a class="stretched-link" href="https://guipietro09.github.io/ProjetoContador/" target="_blank" rel="noopener">Missão Horizon — Contador de Evento</a></h3>
+                                <p class="card-text">Site de um evento temático da NASA com contagem regressiva até a data, página sobre a missão e formulário de contato.</p>
+                                <span class="ver">Abrir projeto →</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </main>
+            <footer class="text-center">Feito por Guilherme · Portfólio de projetos</footer>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
