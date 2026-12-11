@@ -1,0 +1,156 @@
+:root {
+    --creme: #fdf1e1;
+    --laranja: #fb8c2b;
+    --laranja-esc: #c8620f;
+    --marrom: #4a2209;
+}
+
+body {
+    font-family: 'Poppins', system-ui, sans-serif;
+    color: var(--marrom);
+    background: var(--creme) url('img/fundo.jpg') center / cover fixed no-repeat;
+    min-height: 100vh;
+}
+
+.nav-pill {
+    background: rgba(255, 248, 238, 0.85);
+    border: 1px solid #fbd9b3;
+    border-radius: 2rem;
+    padding: 0.5rem 1.25rem;
+}
+
+.brand {
+    font-weight: 800;
+    color: var(--marrom);
+    text-decoration: none;
+    font-size: 1.35rem;
+}
+
+.brand span {
+    color: var(--laranja);
+}
+
+.nav-pill .nav-link {
+    color: var(--marrom);
+    font-weight: 500;
+    border-radius: 2rem;
+    padding: 0.35rem 1rem;
+}
+
+.nav-pill .nav-link:hover,
+.nav-pill .nav-link.active {
+    background: #fbd9b3;
+    color: var(--marrom);
+}
+
+.hero {
+    padding: 4.5rem 0 2.5rem;
+}
+
+.hero h1 {
+    font-weight: 800;
+    font-size: clamp(2.6rem, 7vw, 5rem);
+    line-height: 1;
+    letter-spacing: -0.02em;
+    margin: 0;
+}
+
+.hero h1 .laranja {
+    color: var(--laranja);
+    display: block;
+}
+
+.hero p.lead {
+    font-weight: 500;
+    max-width: 34rem;
+    margin-top: 1.25rem;
+}
+
+.hero .sublinha {
+    width: 14rem;
+    height: 3px;
+    background: var(--laranja);
+    opacity: 0.6;
+    border-radius: 2px;
+    margin-top: 1rem;
+}
+
+.laptop {
+    max-width: 340px;
+    width: 100%;
+}
+
+.btn-marrom {
+    background: var(--marrom);
+    color: #fff;
+    border-radius: 2rem;
+    padding: 0.7rem 1.6rem;
+    font-weight: 600;
+    border: 0;
+}
+
+.btn-marrom:hover {
+    background: var(--laranja-esc);
+    color: #fff;
+}
+
+h2.secao {
+    font-weight: 800;
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+}
+
+.card-projeto {
+    border: 2px solid #fbd9b3;
+    border-radius: 1.5rem;
+    overflow: hidden;
+    background: rgba(255, 248, 238, 0.92);
+    height: 100%;
+}
+
+.card-projeto:hover,
+.card-projeto:focus-within {
+    border-color: var(--laranja);
+}
+
+.card-projeto .capa {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: var(--marrom);
+}
+
+.card-projeto .capa img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-projeto .card-title {
+    font-weight: 800;
+    font-size: 1.35rem;
+}
+
+.card-projeto .card-text {
+    font-size: 0.95rem;
+}
+
+.card-projeto .ver {
+    color: var(--laranja-esc);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.card-projeto a.stretched-link {
+    color: inherit;
+    text-decoration: none;
+}
+
+.card-projeto a.stretched-link:focus-visible {
+    outline: 3px solid var(--marrom);
+    outline-offset: -3px;
+    border-radius: 1.5rem;
+}
+
+footer {
+    padding: 3rem 0 2rem;
+    font-size: 0.9rem;
+}
